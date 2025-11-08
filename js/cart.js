@@ -1,3 +1,30 @@
+let returnFromCart = document.querySelector(".returnFromCart");
+let returnLink = document.createElement("a");
+
+returnLink.href = "./index.html";
+returnLink.innerHTML = `go back to home <i class="fa-solid fa-angles-right"></i>`;
+
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("darkMode");
+   returnLink.style.color = "#f5f2f7ff";
+  returnLink.addEventListener("mouseover", () => {
+  returnLink.style.color = "#f32f91ff";
+});
+
+returnLink.addEventListener("mouseout", () => {
+  returnLink.style.color = "#f5f2f7ff";
+});
+}else{
+  returnLink.addEventListener("mouseover", () => {
+  returnLink.style.color = "#f32f91ff";
+});
+
+returnLink.addEventListener("mouseout", () => {
+  returnLink.style.color = "#8938cbff";
+});
+
+}
+
 let cartArray = JSON.parse(localStorage.getItem("cart")) || [];
 let addedToCart = document.querySelector(".addedToCart")
 let cartSummary = document.querySelector(".cartSummary")
@@ -100,19 +127,8 @@ function display() {
 }
 
 // localStorage.removeItem("cart");
-let returnFromCart = document.querySelector(".returnFromCart");
-let returnLink = document.createElement("a");
 
-returnLink.href = "./index.html";
-returnLink.innerHTML = `go back to home <i class="fa-solid fa-angles-right"></i>`;
 
-returnLink.addEventListener("mouseover", () => {
-  returnLink.style.color = "#f32f91ff";
-});
-
-returnLink.addEventListener("mouseout", () => {
-  returnLink.style.color = "#8938cbff";
-});
 
 returnFromCart.appendChild(returnLink);
 returnFromCart.style.textAlign = "center";

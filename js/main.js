@@ -502,3 +502,24 @@ if (showButtons.length > 0) {
         });
     });
 }
+
+let darkIcon=document.getElementById("darkIcon");
+const body=document.body;
+
+if(localStorage.getItem("theme")==="dark"){
+    body.classList.add("darkMode");
+}
+
+if(darkIcon){
+darkIcon.addEventListener("click", () => {
+   body.classList.toggle("darkMode");
+   if(body.classList.contains("darkMode")){
+    localStorage.setItem("theme","dark");
+     darkIcon.style.color="#a09e9eff";
+   }
+   else{
+    localStorage.setItem("theme","light");
+     darkIcon.style.color="#000";
+   }
+});
+}

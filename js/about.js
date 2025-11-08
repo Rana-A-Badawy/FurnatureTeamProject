@@ -174,7 +174,7 @@ document.addEventListener("DOMContentLoaded", function () {
     subheads.appendChild(subImg);
     var logos = document.createElement("img");
     logos.src =
-      "./images/About/about-us-companies-designers-logos-1-1030x824.jpg";
+      "./images/About/aboutRemove.png";
     logos.alt = "";
     logos.className = "responsive-logos";
     clientsContainer.appendChild(subheads);

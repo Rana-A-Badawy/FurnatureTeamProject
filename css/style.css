@@ -191,7 +191,10 @@ header:before {
   font-weight: 600;
   margin: 0
 }
-
+.loginDark{
+  font-size: .8rem;
+  font-weight: 600;
+}
 
 
 /* start nav */
@@ -850,3 +853,65 @@ section.feature .card .btn i {
 
 /* end popup */
 /* End media */
+
+/* start dark mode */
+#darkIcon{
+  cursor: pointer;
+}
+
+body.darkMode{
+  background-color: #3f3b3b;
+  color: #ccc;
+}
+body.darkMode .load {
+  background-color: #3f3b3b;
+  color: #ccc;
+}
+ body.darkMode .header-top .social-icons{
+  background: #4f4d4d;
+}
+ body.darkMode .social-icons a{
+  background-color:#6b6767;
+}
+body.darkMode .btn--primary{
+  color: white;
+}
+body.darkMode .show-details{
+  color:white;
+}
+body.darkMode .links{
+  background-color: #3F3B3B;
+}
+body.darkMode .links li a{
+  color: white !important;
+}
+body.darkMode .active{
+ background: #4b4045;
+}
+body.darkMode .addedToCart{
+  background-color: #2D2A2B;
+}
+body.darkMode .cart_item{
+  background-color: #3F3B3B;
+}
+body.darkMode .about-body{
+  color: #ffffffa3;
+}
+body.darkMode .product-card{
+  background-color: #4b4045;
+  color: #ccc;
+}
+ body.darkMode .product-card .show-details{
+  color :#ccc;
+ }
+ body.darkMode .add-to-cart{
+  background-color: #735464d4;
+    color :#ccc;
+ }
+ body.darkMode .main-title {
+  color: #ccc !important;
+ }
+  body.darkMode .main-title a{
+      color: #ccc !important;
+  }
+/* end dark mode */
